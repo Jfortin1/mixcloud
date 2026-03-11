@@ -1,0 +1,19 @@
+Package: mixcloud
+Title: Mixcloud R API
+Version: 0.99.00
+Authors@R: c(
+    person("Jean-Philippe", "Fortin", email = "fortin946@gmail.com", role = c("aut", "cre"))
+    )
+Description: This is a R client for the Mixcloud API.
+Depends: R (>= 4.2.0)
+Imports:
+    httr
+Suggests:
+    BiocStyle,
+    knitr,
+    rmarkdown,
+    testthat
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+VignetteBuilder: knitr
